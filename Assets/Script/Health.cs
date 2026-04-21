@@ -8,7 +8,7 @@ public class Health : MonoBehaviour
 
     private float _currentValue;
 
-    public event UnityAction<float, float> HealthChanged;
+    public event UnityAction<float, float> Changed;
 
     public float MaxValue => _maxValue;
     public float CurrentValue => _currentValue;
@@ -24,7 +24,7 @@ public class Health : MonoBehaviour
 
         _currentValue = Mathf.Clamp(_currentValue - damage, 0, _maxValue);
 
-        HealthChanged?.Invoke(_currentValue, _maxValue);
+        Changed?.Invoke(_currentValue, _maxValue);
     }
 
     public void Heal(float amount)
@@ -33,6 +33,6 @@ public class Health : MonoBehaviour
 
         _currentValue = Mathf.Clamp(_currentValue + amount, 0, _maxValue);
 
-        HealthChanged?.Invoke(_currentValue, _maxValue);
+        Changed?.Invoke(_currentValue, _maxValue);
     }
 }

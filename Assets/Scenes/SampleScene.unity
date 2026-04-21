@@ -344,8 +344,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5a028c5b4a6dc3d44a9c7dfddd1ee8d0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthTextIndicator
-  _health: {fileID: 572933333}
-  _healthText: {fileID: 317400229}
+  Health: {fileID: 572933333}
+  _text: {fileID: 317400229}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -696,7 +696,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2bc2f77392158c64983f7625156511f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSliderIndicator
-  _health: {fileID: 572933333}
+  Health: {fileID: 572933333}
   _slider: {fileID: 393073479}
 --- !u!1 &410087039
 GameObject:
@@ -977,6 +977,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthTester
   _health: {fileID: 572933333}
+  _damageButton: {fileID: 2116238898}
+  _healButton: {fileID: 1501071182}
 --- !u!114 &572933333
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1369,19 +1371,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1501071183}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 572933332}
-        m_TargetAssemblyTypeName: HealthTester, Assembly-CSharp
-        m_MethodName: ApplyHeal
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &1501071183
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1522,9 +1512,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04b4866efa177934c981171faeda63b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSmoothSliderIndicator
-  _health: {fileID: 572933333}
+  Health: {fileID: 572933333}
   _slider: {fileID: 1647092853}
-  _fillSpeed: 3
+  _speed: 2
 --- !u!1 &1683261532
 GameObject:
   m_ObjectHideFlags: 0
@@ -1821,19 +1811,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2116238899}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 572933332}
-        m_TargetAssemblyTypeName: HealthTester, Assembly-CSharp
-        m_MethodName: ApplyDamage
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &2116238899
 MonoBehaviour:
   m_ObjectHideFlags: 0

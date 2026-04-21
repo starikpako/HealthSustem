@@ -1,22 +1,17 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class HealthTester : MonoBehaviour
 {
-    private const float DamageAmount = 10f;
-    private const float HealAmount = 10f;
-
     [SerializeField] private Health _health;
+    [SerializeField] private Button _damageButton;
+    [SerializeField] private Button _healButton;  
 
-    public void ApplyDamage()
+    private void Awake()
     {
-        _health.TakeDamage(DamageAmount);
-    }
-
-    public void ApplyHeal()
-    {
-        _health.Heal(HealAmount);
+        _damageButton.onClick.AddListener(() => _health.TakeDamage(10));
+        _healButton.onClick.AddListener(() => _health.Heal(10));
     }
 }
 
 
-      
